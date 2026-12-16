@@ -1,6 +1,6 @@
 [package]
 name = "easy-smt"
-version = "0.3.2"
+version = "0.3.3"
 authors = [
     "Trevor Elliott <awesomelyawesome@gmail.com>",
     "Nick Fitzgerald <fitzgen@gmail.com>",
