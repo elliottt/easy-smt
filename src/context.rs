@@ -758,8 +758,8 @@ impl Context {
 
     /// Get the data for the given s-expression as an `bool`.
     ///
-    /// This allows you to inspect s-expressions. If the s-expression is not an
-    /// cannot be parsed into an `bool` this function returns `None`.
+    /// This allows you to inspect s-expressions. If the s-expression
+    /// cannot be parsed into a `bool` this function returns `None`.
     ///
     /// You may only pass in `SExpr`s that were created by this
     /// `Context`. Failure to do so is safe, but may trigger a panic or return
